@@ -1,0 +1,21 @@
+{
+  "name": "automated-project-management-tool",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/bir-dv/automated-project-management-tool.git",
+  "author": "bir-dv <brukjoseph@gmail.com>",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:frontend": "yarn workspace frontend dev",
+    "dev:backend": "yarn workspace backend start",
+    "dev": "concurrently \"yarn dev:frontend\" \"yarn dev:backend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.1"
+  }
+}
